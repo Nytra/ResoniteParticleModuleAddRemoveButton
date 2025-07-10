@@ -5,11 +5,12 @@
   </PropertyGroup>
 
   <PropertyGroup>
+	<TargetFramework>netstandard2.0</TargetFramework>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <PackageId>ParticleModuleAddRemoveButton</PackageId>
     <Title>ParticleModuleAddRemoveButton</Title>
     <Authors>Nytra</Authors>
-    <Version>1.0.1</Version>
+    <Version>1.0.2</Version>
     <Description>Adds a button to PhotonDust particle module components to quickly add or remove the module from the nearest parent ParticleStyle.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/Nytra/ResoniteParticleModuleAddRemoveButton</PackageProjectUrl>
